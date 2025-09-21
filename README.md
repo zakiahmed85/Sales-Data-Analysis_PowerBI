@@ -52,6 +52,16 @@ This Power BI report provides insights into sales, profit, quantity sold, discou
 - Focus marketing efforts on high-potential cities.
 
 ---
+<h2><a class="anchor" id="dashboard"></a>Dashboard</h2>
+
+- Power BI Dashboard shows:
+    - Aveage discount by promotion categories
+    - Proft and sales
+    - Sales trends by period
+    - cites wise sales
+
+![01Sales Data Analysis](images/Overview.png)
+---
 
 <h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
 
